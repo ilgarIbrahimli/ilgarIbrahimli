@@ -1,6 +1,6 @@
 # Hi, I'm Ilgar Ibrahimli 👋
 
-### Manual QA Tester | Aspiring Automation QA Engineer
+### Manual QA Tester | Junior QA Engineer
 
 I'm a QA Tester passionate about software quality, problem-solving, and delivering reliable user experiences. I have practical experience testing web applications, mobile applications, and games through freelance projects and crowdtesting platforms.
 
