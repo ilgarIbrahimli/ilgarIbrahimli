@@ -66,7 +66,7 @@ Specialization: Mathematics and Computer Science Teaching (English-taught progra
 
 I'm interested in collaborating on QA projects, contributing to software quality, and connecting with professionals in the software testing community.
 
-- 💼 LinkedIn: [Connect with me](www.linkedin.com/in/ilqar-ibrahimli)
+- 💼 LinkedIn: www.linkedin.com/in/ilqar-ibrahimli
 - 📧 Email: ilqar.ibrahimli2002@gmail.com
 
 ---
